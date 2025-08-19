@@ -1,0 +1,75 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="./bootstrap.min.css">
+    <title>CRUD Project</title>
+</head>
+<body>
+    
+    <div class="container">
+        
+        <div class="w-75 bg-info p-5 m-auto mt-3 rounded-3">
+            <h3 class="text-center">ADD PRODUCT</h3>
+
+            <input id="search" placeholder="search" class="w-50 "><br>
+
+            
+            <label for="productID">Product ID:</label>
+            <input class="form-control" type="number" id="productID">
+            <div class="alert alert-danger d-none" id="alertID">  min 1number & max 3 numbers </div>
+
+            <label for="productName">Product Name:</label>
+            <input class="form-control"  type="text" id="productName">
+            <div class="alert alert-danger d-none " id="alertName"> Name min 3 character & max 8 character </div>
+
+            <label for="productPrice">Product Price:</label>
+            <input class="form-control" type="number" id="productPrice">
+            <div class="alert alert-danger d-none" id="alertPrice">  min 1number & max 3 numbers </div>
+
+            <label for="productCategory">Select Category</label>
+            <select class="form-control" name="" id="productCategory">
+                <option value="mobile">Mobile</option>
+                <option value="laptop">Laptop</option>
+                <option value="smart watch">Smart Watch</option>
+                <option value="tv">TV</option>
+
+            </select>
+
+            <label for="productQunt">Product Quantity:</label>
+            <input class="form-control" type="number" id="productQunt">
+            <div class="alert alert-danger d-none" id="alertQuantity">  min 1number & max 3 numbers </div>
+
+            <label for="productDesc">Product Description</label>
+            <textarea class="form-control" name="" id="productDesc"></textarea>
+               <div class="g text-end">
+                 <button  id="addBtn" class="btn btn-primary mt-2 disabled">add product</button>
+               </div>
+        </div>
+        <div class="table ">
+            <table class="table table-primary text-success table-striped mt-3 table-bordered table-hover text-center">
+                <thead>
+                    <th>ID</th>
+                    <th> Name</th>
+                    <th>Price</th>
+                    <th>Category</th>
+                    <th>Quantity</th>
+                    <th>Description</th>
+                    <th></th>
+                    <th></th>
+                </thead>
+                <tbody id="productRow">
+                    
+                </tbody>
+        </table>
+        </div>
+    </div>
+
+<script src="./script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
